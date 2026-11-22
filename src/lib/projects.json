@@ -13,5 +13,12 @@
       "Vercel",
       "Prisma"
     ]
+  },
+  "form_builder": {
+    "title": "Form Builder",
+    "description": "A drag-and-drop form builder web application.",
+    "url": "https://draugr-formbuilder.vercel.app",
+    "repo": "https://github.com/reisene/formbuilder",
+    "stack": ["Next.js", "React", "TypeScript", "Bootstrap"]
   }
 }
