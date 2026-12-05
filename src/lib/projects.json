@@ -20,5 +20,20 @@
     "url": "https://draugr-formbuilder.vercel.app",
     "repo": "https://github.com/reisene/formbuilder",
     "stack": ["Next.js", "React", "TypeScript", "Bootstrap"]
+  },
+  "budget_planner": {
+    "title": "Budget Planner",
+    "description": "",
+    "url": "https://budget-planner.draugskoll.dev",
+    "repo": "https://github.com/reisene/budget-planner",
+    "stack": [
+      "Next.js",
+      "React",
+      "Bootstrap",
+      "Neon",
+      "Prisma",
+      "TypeScript",
+      "Vercel"
+    ]
   }
 }
